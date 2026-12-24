@@ -1,6 +1,6 @@
 # nfc-advent
 
-Hello,everyone this is a custom NFC business card PCB designed in **EasyEDA**
+Hello,everyone this is a custom NFC badge PCB designed in **EasyEDA**
 
 ## Features
 - **Built-in PCB Antenna:** 13.56 MHz spiral coil footprint 
